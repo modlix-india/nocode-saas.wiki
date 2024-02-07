@@ -1,11 +1,11 @@
 <details>
-    <summary><a href="wiki/">Home</a></summary>
-    <ol>
-        <li><a href="wiki/#introduction">Introduction</a></li>
-        <li><a href="wiki/#the-platform---backend">The platform - Backend</a></li>
-        <li><a href="wiki/#the-platform---ui">The platform - UI</a></li>
-        <li><a href="wiki/#other-aspects">Other Aspects</a></li>
-        <li><a href="wiki/#future">Future</a></li>
-        <li><a href="wiki/#applications">Applications</a></li>
-    </ol>
+    <summary><md>[Home](Home)</md></summary>
+    <md>
+    1. [Introduction](Home#introduction)
+    1. [The platform - Backend](Home#the-platform---backend)
+    1. [The platform - UI](Home#the-platform---ui)
+    1. [Other Aspects](Home#other-aspects)
+    1. [Future](Home#future)
+    1. [Applications](Home#applications)
+    </md>
 </details>
