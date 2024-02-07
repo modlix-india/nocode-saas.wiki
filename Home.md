@@ -15,8 +15,9 @@
 
 ## Components of the platform - UI
 
-- **UI**: The UI is a React application that is used to render the definitions served by the UI backend.
+- **UI Engine**: The UI is a React application that is used to render the definitions served by the UI backend.
 - **UI Components**: The UI components are the building blocks of the UI application. These components are used to create the pages.
+- **KIRun**: KIRun is an interpreter written in both Java and JavaScript to interpret the drag and drop logic created in the UI. It is easy to visualize the logic for the user and easy to interpret. The logic is curated based on the drag and drop of functions and the relations among the functions is auto determined.
 
 ## Other Aspects
 
@@ -24,4 +25,25 @@
 
 - **DevOps**: DevOps is a crucial part of the platform, it provides the ability to deploy the application and the resources used in the application. It helps in reducing the load on the server and provides a faster response to the user. We are relying on multi layer caching, the first layer is the in-memory cache called Caffeine and the second layer is the Redis cache.
 
-## :bangbang: Future
+## Future
+
+- **BPM Engine**: BPM Engine is a service that provides the ability to create and manage business processes. It provides the ability to create a process, add steps, and define the actions for each step. It also provides the ability to run the process and monitor the progress of the process.
+
+- **Analytics Engine**: Analytics Engine is a service that provides the ability to analyze the data and the resources used in the application. It helps in understanding the user behavior and the performance of the application. It provides the ability to create custom reports and dashboards to monitor the application.
+
+- **CDN Server**: Current CDN options available in AWS and Akamai is not fitting our need as we need to do multiple things like serve dynamic content from the UI server based on the authorization, client and availability of the resources. Eviction policy for each provider is different. Embedding the logic into the guts of the application make us infrastructure dependent. We will not be able to move out of AWS or Akamai. We are planning to build our own CDN server to serve the UI and the resources used in the application, with proper eviction policies and the ability to serve the content from the nearest location to the user.
+
+- **ChatGPT**: Integrating Chat GPT into the platform to provide various abilities like chatbot, summarization, explanation or create images from prompts. This will help in providing a better user experience in creating Web pages and its content. With ChatGPT integration we can provide the ability to the users to write better BPM processes and Logic on server or UI side.
+
+- **KIRun Version 2**: KIRun is an interpreter written in both Java and JavaScript to interpret the drag and drop logic created in the UI. This is little slow compared to the native code written in either Java or JavaScript. We are planning to rewrite the KIRun in Rust to provide a faster and more secure interpreter. The way the logic currently curated based on the drag and drop of functions and the relations among the functions is auto determined. The way we are doing it is not the best way to do it. We are planning to rewrite the KIRun to provide a better way to curate the logic and the relations among the functions. 
+
+## Applications
+
+We have written a few base applications to start with and create more applications using these. These base applications are also built and working using the no-code strategy.
+
+- **Apps / App Builder**: App Builder is a base application that provides the ability to create and manage applications. It provides the ability to create an application, add resources, and define the UI for the application. This application has the ability to manage security as well.
+
+- **Pages / Page Builder**: Page Builder is a base application that provides the ability to create and manage websites/landing pages. These sites/applications will not have much of server side logic, except for occasional storage of a contact form or integrating an API or adding analytics like Google Analytics or Facebook Pixel. Soon we will integrate the ability to manage the 
+
+- **Market Place**: Market Place is a base application that provides the ability to manage the resources used in the applications or websites or landing pages.
+

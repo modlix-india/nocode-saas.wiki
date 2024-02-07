@@ -1,0 +1,1 @@
+![O](images/logo.svg)penbracket - All rights reserved. 2022
