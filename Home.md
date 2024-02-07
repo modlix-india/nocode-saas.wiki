@@ -23,7 +23,7 @@
 
 - **Caching**: Caching is a crucial part of the platform, it provides the ability to cache the data and the resources used in the application. It helps in reducing the load on the server and provides a faster response to the user. We are relying on multi layer caching, the first layer is the in-memory cache called Caffeine and the second layer is the Redis cache.
 
-- **DevOps**: DevOps is a crucial part of the platform, it provides the ability to deploy the application and the resources used in the application. It helps in reducing the load on the server and provides a faster response to the user. We are relying on multi layer caching, the first layer is the in-memory cache called Caffeine and the second layer is the Redis cache.
+- **DevOps**: DevOps is a crucial part of the platform. Currently, we use github :octocat: Actions for our pipelines. Use AWS EC2 instances to host our services. We also use multiple managed services from AWS like RDS, ElastiCache, S3, CloudFront, and many more. We use Mongo Cloud offering with AWS for Mongo DB. We are planning to move to Kubernetes to provide a better way to manage the services and the resources used in the application.
 
 # Future
 
@@ -36,6 +36,8 @@
 - **ChatGPT**: Integrating Chat GPT into the platform to provide various abilities like chatbot, summarization, explanation or create images from prompts. This will help in providing a better user experience in creating Web pages and its content. With ChatGPT integration we can provide the ability to the users to write better BPM processes and Logic on server or UI side.
 
 - **KIRun Version 2**: KIRun is an interpreter written in both Java and JavaScript to interpret the drag and drop logic created in the UI. This is little slow compared to the native code written in either Java or JavaScript. We are planning to rewrite the KIRun in Rust to provide a faster and more secure interpreter. The way the logic currently curated based on the drag and drop of functions and the relations among the functions is auto determined. The way we are doing it is not the best way to do it. We are planning to rewrite the KIRun to provide a better way to curate the logic and the relations among the functions. 
+
+- **DevOps**: We are planning to move to AWS EKS and add autoscaling to the platform in near future.
 
 # Applications
 
