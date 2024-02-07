@@ -1,1 +1,1 @@
-![O](images/smalllogo.svg)penbracket - All rights reserved. - :envelope: kiran(_at_)openbracket.in
+All rights reserved. ![O](images/smalllogo.svg)penbracket - Reach us at :envelope: kiran(_at_)openbracket.in
