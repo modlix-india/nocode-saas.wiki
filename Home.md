@@ -5,7 +5,7 @@
 > [!IMPORTANT]
 > The nocode-ui repository is a part of the platform and contains the code for the UI application. It is a React application used to create the UI for SaaS applications built on this platform.
 
-# Components of the platform - Backend
+# The platform - Backend
 
 - **Security**: Security is a crucial component of this platform, providing secure data isolation for different tenants and safeguarding the application from potential attacks.
 - **CORE**: Core is the heart of the platform, provides various features like functions, storage, triggers, event actions, and many more.
@@ -13,7 +13,7 @@
 - **Files**: Files is a storage service that provides the ability to store and retrieve files from the platform. It has the capability to store static files used in the UI or secured files used for business. Both stored in the same place, but the authorization determines the read or write access to a file.
 - **Scheduler**: Scheduler is a service that provides the ability to schedule a function or event action to run at a specific time or at regular intervals. :bangbang: In future we use this scheduler to schedule events in the BPM engine to run an action or a step at a specific time or at regular intervals.
 
-# Components of the platform - UI
+# The platform - UI
 
 - **UI Engine**: The UI is a React application that is used to render the definitions served by the UI backend.
 - **UI Components**: The UI components are the building blocks of the UI application. These components are used to create the pages.
