@@ -1,1 +1,1 @@
-![O](images/logo.svg)penbracket - All rights reserved. 2022
+![O](images/smalllogo.svg)penbracket - All rights reserved. - :envelope: kiran(_at_)openbracket.in
