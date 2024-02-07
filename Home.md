@@ -5,7 +5,7 @@
 > [!IMPORTANT]
 > The nocode-ui repository is a part of the platform and contains the code for the UI application. It is a React application used to create the UI for SaaS applications built on this platform.
 
-## Components of the platform - Backend
+# Components of the platform - Backend
 
 - **Security**: Security is a crucial component of this platform, providing secure data isolation for different tenants and safeguarding the application from potential attacks.
 - **CORE**: Core is the heart of the platform, provides various features like functions, storage, triggers, event actions, and many more.
@@ -13,19 +13,19 @@
 - **Files**: Files is a storage service that provides the ability to store and retrieve files from the platform. It has the capability to store static files used in the UI or secured files used for business. Both stored in the same place, but the authorization determines the read or write access to a file.
 - **Scheduler**: Scheduler is a service that provides the ability to schedule a function or event action to run at a specific time or at regular intervals. :bangbang: In future we use this scheduler to schedule events in the BPM engine to run an action or a step at a specific time or at regular intervals.
 
-## Components of the platform - UI
+# Components of the platform - UI
 
 - **UI Engine**: The UI is a React application that is used to render the definitions served by the UI backend.
 - **UI Components**: The UI components are the building blocks of the UI application. These components are used to create the pages.
 - **KIRun**: KIRun is an interpreter written in both Java and JavaScript to interpret the drag and drop logic created in the UI. It is easy to visualize the logic for the user and easy to interpret. The logic is curated based on the drag and drop of functions and the relations among the functions is auto determined.
 
-## Other Aspects
+# Other Aspects
 
 - **Caching**: Caching is a crucial part of the platform, it provides the ability to cache the data and the resources used in the application. It helps in reducing the load on the server and provides a faster response to the user. We are relying on multi layer caching, the first layer is the in-memory cache called Caffeine and the second layer is the Redis cache.
 
 - **DevOps**: DevOps is a crucial part of the platform, it provides the ability to deploy the application and the resources used in the application. It helps in reducing the load on the server and provides a faster response to the user. We are relying on multi layer caching, the first layer is the in-memory cache called Caffeine and the second layer is the Redis cache.
 
-## Future
+# Future
 
 - **BPM Engine**: BPM Engine is a service that provides the ability to create and manage business processes. It provides the ability to create a process, add steps, and define the actions for each step. It also provides the ability to run the process and monitor the progress of the process.
 
@@ -37,7 +37,7 @@
 
 - **KIRun Version 2**: KIRun is an interpreter written in both Java and JavaScript to interpret the drag and drop logic created in the UI. This is little slow compared to the native code written in either Java or JavaScript. We are planning to rewrite the KIRun in Rust to provide a faster and more secure interpreter. The way the logic currently curated based on the drag and drop of functions and the relations among the functions is auto determined. The way we are doing it is not the best way to do it. We are planning to rewrite the KIRun to provide a better way to curate the logic and the relations among the functions. 
 
-## Applications
+# Applications
 
 We have written a few base applications to start with and create more applications using these. These base applications are also built and working using the no-code strategy.
 
