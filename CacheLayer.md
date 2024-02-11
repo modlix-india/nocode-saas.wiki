@@ -46,7 +46,7 @@ In very rare cases, you may need to write to the cache first and then to the dat
 
 ## How to use Cache Service
 
-The ```CacheService``` can be auto wired into any spring service or component. The following methods are available for use.
+The ```CacheService``` can be auto wired into any spring service or component.
 
 When the service starts we shall start listening to any commands from Redis to evict the cache. This is to ensure that the cache is in sync with the database. The cache will be evicted based on the key and name of the cache.
 
@@ -63,6 +63,8 @@ cacheService.put("PersonsCache", "person1", "o", "n", "e");
 
 cacheService.get("PersonsCache", "o", "n", "e"); // returns Mono<String> with value "person1"
 ```
+
+The following methods are available for use.
 
 - **put** method stores the value in the cache with the key name in the cache name. The value will be stored in both Caffeine and Redis.
 
