@@ -25,14 +25,14 @@ The following diagram will show the sequence of events when evicting from cache.
 
 ```mermaid
 sequenceDiagram
-    AnyService-->>+CacheService: Evict from [cache] with [key]
-    CacheService-->>+Redis: Issue Async Command to evict from [cache] with [key]
-    Redis-->>-CacheService:Done
-    CacheService-->>+Redis: Evict from [cache] with [key]
+    AnyService->>+CacheService: Evict from [cache] with [key]
+    CacheService->>+Redis: Issue Async Command to evict from [cache] with [key]
+    Redis-->-CacheService:Done
+    CacheService->>+Redis: Evict from [cache] with [key]
     Redis-->>-CacheService:Done
     CacheService-->>-AnyService: Done
     Redis-)CacheService: Message command to evict from [cache] with [key]
-    CacheService-->>+Caffeine: Evict from [cache] with [key]
+    CacheService->>+Caffeine: Evict from [cache] with [key]
     Caffeine-->>-CacheService: Done
 ```
 
