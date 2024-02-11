@@ -14,6 +14,7 @@ sequenceDiagram
         Caffeine-->>-CacheService: Data
         CacheService-->>-AnyService: Data
     else not available
+        Caffeine-->>-CacheService: null
         CacheService->>+Redis: Get data from cache
         Redis-->>-CacheService: Data
         CacheService-->>-AnyService: Data
