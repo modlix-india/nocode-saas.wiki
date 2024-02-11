@@ -8,15 +8,15 @@ We are not using the default cache manager provided by Spring and any of the ann
 
 ```mermaid
 sequenceDiagram
-    AnyService->>+CacheService: Get data from cache
-    CacheService->>+Caffeine: Get data from cache
+    AnyService->>+CacheService: Get data from cache with [key]
     alt is available
-        Caffeine-->>-CacheService: Data
-        CacheService-->>-AnyService: Data
+        CacheService->>+Caffeine: Get data with [key]
+        Caffeine-->>-CacheService: Data    
     else not available
+        CacheService->>+Caffeine: Get data with [key]
         Caffeine-->>-CacheService: null
-        CacheService->>+Redis: Get data from cache
+        CacheService->>+Redis: Get data with [key]
         Redis-->>-CacheService: Data
-        CacheService-->>-AnyService: Data
     end
+    CacheService-->>-AnyService: Data
 ```
