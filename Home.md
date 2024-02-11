@@ -57,7 +57,7 @@ We have written a few base applications to start with and create more applicatio
 
 The entire platform relies on several common libraries that are used across the services. These libraries are used to provide the common functionality across the services. These libraries are written by us. Please go through the following links to understand the libraries we used.
 
-- [CacheLayer](CacheLayer) - Cache Layer is the base library used by other services in the platform to retreive the data from the cache. It is used in multiple services.
+- [Cache Layer](CacheLayer) - Cache Layer is the base library used by other services in the platform to retreive the data from the cache. It is used in multiple services.
 - [Commons](Commons) - Base library for the platform as these will be used in multiple services.
 - [Commons-jooq](Commons-jooq) - Base library for those services which use Mysql as backend and JOOQ as the DSL tool in Spring to query data from the database.
 - [Commons-mongo](Commons-mongo) - Base library for those services which use Mongo as backend and Spring Data Mongo to query data from the database.
