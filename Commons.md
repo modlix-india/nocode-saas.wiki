@@ -162,7 +162,7 @@ This utility provides functionality for String operations.
 
 - *safeEquals* Method ```public static boolean safeEquals(String str, String str2)``` similar implementation of EqualsUtil.
 
-- *onlyAlphavetAllowed* Method returns false if the argument is null or a string that has any characters other than a-z lowercase or uppercase, else return true.
+- *onlyAlphabetAllowed* Method returns false if the argument is null or a string that has any characters other than a-z lowercase or uppercase, else return true.
 
 - *removeLineFeedOrNewLineChars* Method removes all the '\r' and '\n' characters in the ending of a string.
 
