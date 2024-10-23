@@ -48,3 +48,15 @@ We are providing a mechanism where an application can be attributed with pre-set
 2. URL_SUFFIX - This property is used to hold the suffix of the URL after registration. For example - in CX app, after a business is registered - we create a subdomain URL. This property is configured with Stage.Modlix.com based on the environment it is deployed in.
 
 3. URL - This property gives you the URL of an application at a client level. This is only required if you are overriding the auto generated or configured URL in the system. **ATTACH AN EXAMPLE**
+
+# Read Access
+
+For any client to log-in into an application, one would require Read Access. This can be provided either by system client or the application owner. OR anyone who has the write access to the application. Other the login privileges, Read Access will only provide definition read functionality for all CORE and UI objects.
+
+# Write Access
+
+By default the creator of application will gain Write Access. All others need to gain this access explicitly either from system client or application owner. Anyone other than owner editing the CORE, UI or Security objects will create a delta but wont change anything that is provided by the owner of application. This ensures the "concept of inheritance". 
+
+# Dependency
+
+Application dependency is a concept which allows to usage of objects from the dependent application in the client's access range. For example - in CX app, we use KYC as a dependency which let CX App consume UI and Business Logic. To add an App as a dependency, one has to be the owner of the application. It cannot be added just because one has write access.
