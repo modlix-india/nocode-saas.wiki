@@ -1,1 +1,1 @@
-All rights reserved. ![O](images/smalllogo.svg)penbracket - Reach us at :envelope: kiran(_at_)openbracket.in
+All rights reserved. MODLIX - Reach us at kiran(_at_)MODLIX.COM
