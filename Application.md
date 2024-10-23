@@ -29,3 +29,22 @@ Everything in this platform is based on the concept of inheritance with very few
 # Update
 
 A user should have the authority **Authorities.Application_UPDATE** to update an application. Application name, access type, thumbnail URL are the only details one can modify even they are SYSTEM level client. The people who can update an application are SYSTEM client users or the users of the client who created the application or the users of the client who is managing the client for whom the application is created.
+
+# Removal
+
+A user should have the authority **Authorities.Application_DELETE** to delete an application. All the rules applied in Update will also be applied here. While removing an application or the associated objects like packages, permissions, roles, authorization accesses, URLs, client certificates, app dependencies, properties, registration accesses, registration package and user roles should be removed before deleting the application.
+
+In the multi-server, we are providing the REST end point to clean up all the associated objects of an application in one go. This service would connect to all security, CORE and UI servers to provide this clean up. This service is partially completed which needs a second look.
+
+# Properties
+
+We are providing a mechanism where an application can be attributed with pre-set properties. 
+1. REGISTRATION_TYPE - This property holds the type of registration for a given app which can be configured at a client level. 
+- Registration through code is used when you want to generate a code for sign-up. 
+- Registration through immediate log-in is used when there is no need for any verification and is taken directly to the home page/screen. 
+- Registration through email verification is used to verify the email immediately after sign-up.
+- Registration through OTP verification either through email or phone number text message.
+
+2. URL_SUFFIX - This property is used to hold the suffix of the URL after registration. For example - in CX app, after a business is registered - we create a subdomain URL. This property is configured with Stage.Modlix.com based on the environment it is deployed in.
+
+3. URL - This property gives you the URL of an application at a client level. This is only required if you are overriding the auto generated or configured URL in the system. **ATTACH AN EXAMPLE**
