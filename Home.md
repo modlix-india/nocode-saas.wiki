@@ -1,6 +1,6 @@
 # Introduction
 
-![](https://avatars.githubusercontent.com/u/82038109?s=48&v=4) is a no-code/low-code platform for creating SaaS applications using various resources from the marketplace. These resources from the marketplace help in creating a SaaS application without writing a single line of code. The resources are created by the community from with in our organization.
+![](https://avatars.githubusercontent.com/u/82038109?s=48&v=4) MODLIX is a no-code/low-code platform for creating SaaS applications using various resources from the marketplace. These resources from the marketplace help in creating a SaaS application without writing a single line of code. The resources are created by the community from with in our organization.
 
 > [!IMPORTANT]
 > The nocode-ui repository is a part of the platform and contains the code for the UI application. It is a React application used to create the UI for SaaS applications built on this platform.
