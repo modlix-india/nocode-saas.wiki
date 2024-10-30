@@ -1,1 +1,1 @@
-All rights reserved. MODLIX - Reach us at kiran(_at_)MODLIX.COM
+All rights reserved. MODLIX AI - Reach us at kiran(_at_)MODLIX.COM
